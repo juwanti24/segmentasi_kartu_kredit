@@ -1,0 +1,24 @@
+# Tema aplikasi – aturan warna 60:30:10
+#   60% dominan  : #F5F7FB (latar) + #FFFFFF (panel, kotak isian)  -> netral terang, nyaman dibaca
+#   30% sekunder : #14284B (navy: sidebar, judul, kartu hasil)     -> kesan bank, tepercaya
+#   10% aksen    : #F5B83D (emas: tombol utama, slider, chip kartu) -> menarik mata ke aksi & hasil
+# Huruf: Plus Jakarta Sans (dimuat dari Google Fonts di app.py)
+
+[theme]
+base = "light"
+primaryColor = "#F5B83D"
+backgroundColor = "#F5F7FB"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#1B2638"
+font = "'Plus Jakarta Sans', sans-serif"
+headingFont = "'Plus Jakarta Sans', sans-serif"
+baseFontSize = 15
+baseRadius = "10px"
+borderColor = "#DDE3EC"
+showWidgetBorder = true
+
+[theme.sidebar]
+backgroundColor = "#14284B"
+secondaryBackgroundColor = "#1E3866"
+textColor = "#E8EEF7"
+borderColor = "#2C4675"
