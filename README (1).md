@@ -12,6 +12,7 @@ dataset Kaggle *Credit Card Dataset for Clustering*.
 | `model_kmeans.joblib` | Model K-Means, scaler 13 fitur, daftar fitur, kolom log, nama segmen |
 | `prep_artifacts.joblib` | Median imputasi dari tahap data preparation |
 | `requirements.txt` | Library yang dipasang server |
+| `.streamlit/config.toml` | Tema warna 60:30:10 (latar terang 60%, navy 30%, emas 10%) dan huruf Plus Jakarta Sans |
 
 ## Menjalankan di komputer sendiri
 ```bash
