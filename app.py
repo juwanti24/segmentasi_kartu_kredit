@@ -241,10 +241,10 @@ BOLEH_KOSONG = ["MINIMUM_PAYMENTS", "CREDIT_LIMIT"]
 
 # label singkat, keterangan (tooltip)
 INFO_FITUR = {
-    "BALANCE": ("Saldo terutang", "Sisa tagihan yang belum dibayar."),
+    "BALANCE": ("Saldo (BALANCE)", "Sisa saldo pada akun yang dapat dipakai untuk berbelanja."),
     "CREDIT_LIMIT": ("Limit kredit", "Batas maksimal pemakaian kartu."),
     "BALANCE_FREQUENCY": ("Frekuensi saldo diperbarui", "0 = hampir tidak pernah, 1 = setiap bulan."),
-    "ONEOFF_PURCHASES": ("Belanja sekali bayar", "Total belanja yang langsung dibayar penuh."),
+    "ONEOFF_PURCHASES": ("Belanja sekali bayar", "Nilai pembelian maksimum yang dilakukan sekali bayar."),
     "INSTALLMENTS_PURCHASES": ("Belanja cicilan", "Total belanja yang dicicil."),
     "PURCHASES_FREQUENCY": ("Semua belanja", "Seberapa sering kartu dipakai belanja apa pun."),
     "ONEOFF_PURCHASES_FREQUENCY": ("Sekali bayar", "Seberapa sering belanja sekali bayar."),
@@ -261,7 +261,7 @@ INFO_SEGMEN = {
                           "Tawarkan kenaikan limit, reward atau cashback premium, dan program loyalitas eksklusif."),
     "Pembelanja Cicilan": ("Sangat sering belanja dan sebagian besar dicicil; paling sering melunasi penuh.",
                            "Tawarkan promo cicilan 0% bersama merchant dan kenaikan limit bertahap."),
-    "Pengguna Uang Tunai": ("Hampir tidak belanja, sering tarik tunai, dan saldo terutangnya tinggi.",
+    "Pengguna Uang Tunai": ("Hampir tidak belanja, sering tarik tunai, dan saldonya tinggi.",
                             "Beri edukasi biaya tarik tunai, ajak beralih ke belanja atau cicilan, dan pantau risikonya."),
     "Pengguna Pasif": ("Aktivitas sangat rendah: saldo hampir nol, belanja kecil dan jarang.",
                        "Jalankan kampanye aktivasi, promo transaksi pertama, dan pengingat manfaat kartu."),
